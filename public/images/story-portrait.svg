@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1250"
+     viewBox="0 0 1000 1250" role="img" aria-label="The full vintage welcome table">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F8F5F0"/>
+      <stop offset="1" stop-color="#E8DCCB"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="1250" fill="url(#g)"/>
+  <rect x="10" y="10" width="980" height="1230" fill="none"
+        stroke="#8A6A32" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="2 6" rx="6"/>
+  <g transform="translate(400.0,507.0) scale(1)">
+    
+    <g transform="translate(100,104)" fill="none" stroke="#8A6A32" stroke-width="2.2"
+       stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-40 6 h80 l8 22 h-96 z"/>
+      <path d="M-24 6 l4 -18 h40 l4 18"/>
+      <rect x="24" y="-16" width="18" height="22" rx="3"/>
+      <path d="M-40 34 v8 M40 34 v8"/>
+    </g>
+
+  </g>
+  <text x="500.0" y="695.0" text-anchor="middle"
+        font-family="Georgia, serif" font-size="15" fill="#2F2F2F"
+        letter-spacing="0.5">The full vintage welcome table</text>
+  <text x="500.0" y="719.0" text-anchor="middle"
+        font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#8A6A32"
+        letter-spacing="2.5">PLACEHOLDER · REPLACE WITH PHOTOGRAPHY</text>
+</svg>

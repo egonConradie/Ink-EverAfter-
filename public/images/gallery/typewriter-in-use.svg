@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000"
+     viewBox="0 0 800 1000" role="img" aria-label="Guest typing a message">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F8F5F0"/>
+      <stop offset="1" stop-color="#E8DCCB"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#g)"/>
+  <rect x="10" y="10" width="780" height="980" fill="none"
+        stroke="#8A6A32" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="2 6" rx="6"/>
+  <g transform="translate(300.0,382.0) scale(1)">
+    
+    <g transform="translate(100,104)" fill="none" stroke="#8A6A32" stroke-width="2.2"
+       stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-46 6 h92 l10 30 h-112 z"/>
+      <path d="M-34 6 l6 -22 h56 l6 22"/>
+      <path d="M-20 -16 h40" />
+      <line x1="-30" y1="20" x2="30" y2="20"/>
+      <rect x="-22" y="30" width="44" height="7" rx="3"/>
+      <circle cx="-42" cy="-2" r="1.6" fill="#8A6A32"/>
+      <circle cx="42" cy="-2" r="1.6" fill="#8A6A32"/>
+      <path d="M-14 -30 h28 v10 h-28 z"/>
+    </g>
+
+  </g>
+  <text x="400.0" y="570.0" text-anchor="middle"
+        font-family="Georgia, serif" font-size="15" fill="#2F2F2F"
+        letter-spacing="0.5">Guest typing a message</text>
+  <text x="400.0" y="594.0" text-anchor="middle"
+        font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#8A6A32"
+        letter-spacing="2.5">PLACEHOLDER · REPLACE WITH PHOTOGRAPHY</text>
+</svg>

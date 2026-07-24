@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F8F5F0"/>
+      <stop offset="1" stop-color="#E8DCCB"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="30" y="30" width="1140" height="570" fill="none" stroke="#C4A46B" stroke-width="2" rx="10"/>
+  <g transform="translate(600,150) scale(1.1)">
+    <g transform="translate(100,104)" fill="none" stroke="#8A6A32" stroke-width="2.2"
+       stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-46 6 h92 l10 30 h-112 z"/>
+      <path d="M-34 6 l6 -22 h56 l6 22"/>
+      <path d="M-20 -16 h40" />
+      <line x1="-30" y1="20" x2="30" y2="20"/>
+      <rect x="-22" y="30" width="44" height="7" rx="3"/>
+      <circle cx="-42" cy="-2" r="1.6" fill="#8A6A32"/>
+      <circle cx="42" cy="-2" r="1.6" fill="#8A6A32"/>
+      <path d="M-14 -30 h28 v10 h-28 z"/>
+    </g>
+</g>
+  <text x="600" y="360" text-anchor="middle" font-family="Georgia, serif" font-size="72"
+        fill="#2F2F2F">Ink &amp; Ever After</text>
+  <text x="600" y="430" text-anchor="middle" font-family="Georgia, serif" font-size="34"
+        font-style="italic" fill="#8A6A32">Love Letters for Ever After</text>
+  <text x="600" y="500" text-anchor="middle" font-family="Helvetica, Arial, sans-serif"
+        font-size="22" letter-spacing="4" fill="#2F2F2F">VINTAGE WEDDING RENTALS · CAPE TOWN</text>
+</svg>
